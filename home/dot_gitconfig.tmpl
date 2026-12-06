@@ -40,6 +40,16 @@
 [user]
 	name = {{ .name }}
 	email = {{ .email }}
+{{- if not .server }}
+	# Sign commits with the SSH key. GitHub shows them as Verified once this key is
+	# added to the account as a Signing key (separate from adding it as an auth key).
+	# Not on servers: the key lives on the laptop and agent forwarding is off.
+	signingkey = {{ .chezmoi.homeDir }}/.ssh/id_ed25519.pub
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true
+{{- end }}
 [pull]
 	rebase = true
 [push]

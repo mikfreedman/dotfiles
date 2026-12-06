@@ -47,6 +47,8 @@
 	signingkey = {{ .chezmoi.homeDir }}/.ssh/id_ed25519.pub
 [gpg]
 	format = ssh
+[gpg "ssh"]
+	program = {{ .chezmoi.homeDir }}/.config/git/bitwarden-ssh-keygen
 [commit]
 	gpgsign = true
 {{- end }}

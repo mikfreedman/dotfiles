@@ -1,0 +1,4 @@
+# Connect to GitHub with keys from Bitwarden's SSH agent while the Bitwarden app is
+# running. Otherwise ssh uses SSH_AUTH_SOCK's agent and ~/.ssh keys as usual.
+Match host github.com exec "test -S %d/.bitwarden-ssh-agent.sock"
+  IdentityAgent %d/.bitwarden-ssh-agent.sock

@@ -2,4 +2,6 @@
 .config/nvim
 .gvimrc
 .config/ghostty
+.config/git/bitwarden-ssh-keygen
+.ssh
 {{ end }}

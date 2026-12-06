@@ -31,6 +31,7 @@ you already have instead, run `chezmoi init --apply --source <path-to-checkout>`
 |---|---|
 | `dot_zshrc`, `dot_zprofile`, `dot_zshenv`, `dot_zlogin` | zsh, no framework: plain options and completion plus [zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting) and [zsh-history-substring-search](https://github.com/zsh-users/zsh-history-substring-search) |
 | `dot_gitconfig.tmpl`, `dot_fzfrc` | git (name/email from your answers), fzf |
+| `private_dot_ssh/`, `dot_config/git/executable_bitwarden-ssh-keygen` | GitHub connections and commit signing through Bitwarden's SSH agent while the app runs (not on servers); `~/.ssh/config` stays yours, chezmoi only adds an `Include ~/.ssh/config.d/*` line at the top |
 | `dot_config/starship.toml` | [starship](https://starship.rs) prompt |
 | `dot_config/ghostty/config.ghostty` | [Ghostty](https://ghostty.org) terminal (not on servers) |
 | `dot_config/tmux/tmux.conf` | [tmux](https://github.com/tmux/tmux) |

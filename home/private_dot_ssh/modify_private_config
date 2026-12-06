@@ -1,0 +1,13 @@
+#!/bin/sh
+# ~/.ssh/config stays machine-local. chezmoi pipes the current file through this script,
+# which only makes sure it starts with an Include for the snippets in ~/.ssh/config.d.
+# It goes first so the snippets apply before any Host blocks below it.
+include='Include ~/.ssh/config.d/*'
+config=$(cat)
+if printf '%s\n' "$config" | grep -qxF "$include"; then
+  printf '%s\n' "$config"
+elif [ -z "$config" ]; then
+  printf '%s\n' "$include"
+else
+  printf '%s\n\n%s\n' "$include" "$config"
+fi

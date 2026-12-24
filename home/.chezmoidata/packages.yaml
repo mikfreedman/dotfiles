@@ -17,9 +17,14 @@ packages:
     # Installed everywhere with mise (`mise use -g`), since apt's versions are old or missing
     mise: [zoxide, starship, eza, atuin]
 
-# Pinned versions for Linux installs (macOS uses whatever Homebrew has)
+# Pinned versions for Linux installs (macOS uses whatever Homebrew has).
+# The renovate comments tell Renovate where each version comes from (see renovate.json).
 versions:
+  # renovate: datasource=github-releases depName=jdx/mise
   mise: v2026.11.0
+  # renovate: datasource=github-releases depName=neovim/neovim
   nvim: v0.12.6
+  # renovate: datasource=github-releases depName=tree-sitter/tree-sitter
   tree_sitter: v0.27.1
+  # renovate: datasource=github-releases depName=ryanoasis/nerd-fonts
   nerd_fonts: v3.5.1

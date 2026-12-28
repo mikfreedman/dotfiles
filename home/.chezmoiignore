@@ -5,3 +5,6 @@
 .config/git/bitwarden-ssh-keygen
 .ssh
 {{ end }}
+{{ if or .server (ne .chezmoi.os "darwin") }}
+.hammerspoon
+{{ end }}

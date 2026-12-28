@@ -34,6 +34,7 @@ you already have instead, run `chezmoi init --apply --source <path-to-checkout>`
 | `private_dot_ssh/`, `dot_config/git/executable_bitwarden-ssh-keygen` | GitHub connections and commit signing through Bitwarden's SSH agent while the app runs (not on servers); `~/.ssh/config` stays yours, chezmoi only adds an `Include ~/.ssh/config.d/*` line at the top |
 | `dot_config/starship.toml` | [starship](https://starship.rs) prompt |
 | `dot_config/ghostty/config.ghostty` | [Ghostty](https://ghostty.org) terminal (not on servers) |
+| `dot_hammerspoon/` | [Hammerspoon](https://www.hammerspoon.org): ctrl+option+cmd+P cycles appearance Auto → Dark → Light (macOS, not on servers) |
 | `dot_config/tmux/tmux.conf` | [tmux](https://github.com/tmux/tmux) |
 | `dot_vimrc`, `dot_gvimrc`, `dot_vim/`, `dot_config/nvim/` | Vim and Neovim, see [docs/vim.md](docs/vim.md) |
 | `.chezmoiexternal.toml.tmpl`, `.chezmoidata/{vim,zsh}_plugins.yaml` | Vim and zsh plugins (pinned to commits) |

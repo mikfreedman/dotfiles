@@ -33,6 +33,7 @@ packages:
         neovim,
         tree-sitter-cli,
         docker/tap/sbx,
+        bitwarden-cli,
       ]
     # Installed one at a time; a failure (e.g. a network that blocks the download) warns
     # instead of stopping the run
